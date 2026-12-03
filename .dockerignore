@@ -3,4 +3,4 @@
 *.md
 
 # don't ship the crack tool, people could use it to crack my box!
-*.py
+*crack.py
