@@ -11,7 +11,7 @@ COPY message.txt ./
 RUN mkdir locks && python3 caesar.py encrypt 11 message.txt > locks/secret1.txt && rm message.txt
 
 # extra security!! only the owner can read the lock, and we don't run as root
-RUN chmod 600 locks/secret1.txt
+RUN chmod 644 locks/secret1.txt
 USER nobody
 
 CMD ["python3", "box.py"]
