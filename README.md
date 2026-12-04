@@ -1,8 +1,8 @@
-# Jordan's Secret Box
+Secret Box
 
-my first docker project!! it prints a secret message that nobody can read.
+There are 2 encrypted messages!
 
 to run it:
 
-    docker build -t box .
-    docker run --rm box
+docker build -t mybox https://github.com/ramonzuniga01/secret-box.git#main
+docker run --rm mybox
